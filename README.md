@@ -19,7 +19,7 @@ My long-term goal is to become an AI Developer and build intelligent application
 
 ### 📫 How to Reach Me
 - **GitHub:** [YasharHosseinZadeh](https://github.com/YasharHosseinZadeh)
-- **LinkedIn:** [Yashar Hossein Zadeh](https://www.linkedin.com/in/yashar-mhz-0537b042b/)
+- **LinkedIn:** [Yashar Hossein Zadeh](https://www.linkedin.com/in/yashar-hossein-zadeh-0537b042b/)
 
 ---
 
